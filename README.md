@@ -2,9 +2,39 @@
 
 一个会记事、有作息、住在浮空小岛上的长期陪伴角色，作为 [AstrBot](https://github.com/AstrBotDevs/AstrBot) 插件运行。
 
+<p><img src="docs/hero.svg" width="100%" alt="一镜到底：你在手机里说下周三考驾照，这句话变成光点飞到小岛的老树上。她在岛上浇菜、陪猫。夜里光点聚成一张印象卡。过了那天，她把消息送回手机：驾照考得怎么样？"></p>
+
 她会把聊过的事写进一张带遗忘曲线的记忆图，按六维驱力决定接下来去读书、种菜、逗猫还是给你发消息，在一座有天气、日照、菜地和猫的小岛上过自己的日子，并据此和你聊天。
 
 > **效度声明**：这是一个状态机 + 大语言模型的角色系统，不具备意识或主观体验。文中「量子」只是玻恩规则形式的数学借用，「卦象」只是 6 位状态编码，不做任何占断。被认真问到时，她会如实说明自己是程序驱动的角色。
+
+## 看图认功能
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/memory-dark.svg"><img src="docs/memory-light.svg" width="100%" alt="三句话里，两句闲话变淡，「我对花生过敏」变成一颗光点飞到记忆树上。三个月后问晚上吃什么，她记得不放花生。"></picture></p>
+
+默认只记重要度 5 以上的话，门槛可以调。
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/plan-dark.svg"><img src="docs/plan-light.svg" width="100%" alt="你说下周三考驾照。日历一天天翻过去，到了星期四，她主动问：驾照考得怎么样？"></picture></p>
+
+主动问的是主人；免打扰时段不会发。
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-dark.svg"><img src="docs/card-light.svg" width="100%" alt="夜里她整理阿明的印象卡：「住在杭州」划掉，换成「搬到成都了」，旧的记成「以前住杭州」。"></picture></p>
+
+每人一张，她自己也有一张。发 `/印象` 能看到她对你的印象。
+
+<p><img src="docs/island.svg" width="100%" alt="浮空小岛的一天：她给菜地浇水，下雨了回屋，雨停和猫玩，天黑后屋里亮灯。"></p>
+
+想看她在干嘛，发 `/岛`、`/农场` 或 `/状态`。
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/drive-dark.svg"><img src="docs/drive-light.svg" width="100%" alt="六条驱力起起落落：玩耍最高时她去逗猫，好奇最高时去读书，社交最高时给你发消息。"></picture></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/group-dark.svg"><img src="docs/group-light.svg" width="100%" alt="阿明私聊里说想辞职。群里有人问阿明怎么了，她只说：你去问他自己呀。"></picture></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cost-dark.svg"><img src="docs/cost-light.svg" width="100%" alt="浇水、喂猫、读书、打扫都由规则决定，不用模型；只有陪你聊天时才用。发 /成本 可以看花了多少。"></picture></p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/tools-dark.svg"><img src="docs/tools-light.svg" width="100%" alt="你问今晚有没有流星雨，她先联网查一下，再回答：有，后半夜最多，记得穿厚点。"></picture></p>
+
+*这些动画是画出来的，人名和对话都是编的。实际用的时候都在 QQ 里。*
 
 ## 特性
 
