@@ -52,8 +52,8 @@
 
 在 AstrBot WebUI 的「插件」页任选一种方式：
 
-- 从链接安装：`https://github.com/chen256843-arch/astrbot_plugin_dafeiyu`
-- 从文件安装：在 [Releases](https://github.com/chen256843-arch/astrbot_plugin_dafeiyu/releases) 下载 zip 上传
+- 从链接安装：`https://github.com/Chenqiaofou/astrbot_plugin_dafeiyu`
+- 从文件安装：在 [Releases](https://github.com/Chenqiaofou/astrbot_plugin_dafeiyu/releases) 下载 zip 上传
 
 依赖（`httpx`、`numpy`、`tzdata`）由 AstrBot 按 `requirements.txt` 自动安装。需要 AstrBot ≥ 4.16，目前只在 OneBot v11（aiocqhttp）平台上测试过。
 
