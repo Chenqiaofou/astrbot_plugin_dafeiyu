@@ -22,7 +22,7 @@ SnowLuma ──反向 WebSocket──▶ AstrBot :6199（aiocqhttp 适配器）
 
 ```bash
 mkdir -p ~/dafeiyu-bot && cd ~/dafeiyu-bot
-curl -fsSLO https://raw.githubusercontent.com/chen256843-arch/astrbot_plugin_dafeiyu/main/deploy/docker-compose.yml
+curl -fsSLO https://raw.githubusercontent.com/Chenqiaofou/astrbot_plugin_dafeiyu/main/deploy/docker-compose.yml
 docker compose up -d
 ```
 
@@ -103,11 +103,11 @@ openssl rand -hex 16
 
 AstrBot WebUI → 插件 → 安装插件，任选一种：
 
-- 从链接安装：`https://github.com/chen256843-arch/astrbot_plugin_dafeiyu`
-- 从文件安装：上传 [Releases](https://github.com/chen256843-arch/astrbot_plugin_dafeiyu/releases) 里的 zip
+- 从链接安装：`https://github.com/Chenqiaofou/astrbot_plugin_dafeiyu`
+- 从文件安装：上传 [Releases](https://github.com/Chenqiaofou/astrbot_plugin_dafeiyu/releases) 里的 zip
 - 手动：
   ```bash
-  git clone https://github.com/chen256843-arch/astrbot_plugin_dafeiyu ~/dafeiyu-bot/astrbot-data/plugins/astrbot_plugin_dafeiyu
+  git clone https://github.com/Chenqiaofou/astrbot_plugin_dafeiyu ~/dafeiyu-bot/astrbot-data/plugins/astrbot_plugin_dafeiyu
   docker restart astrbot
   ```
 
